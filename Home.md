@@ -1,1 +1,1 @@
-Welcome to the pi_notes wiki!
+See sidebar on the right for the various topics
