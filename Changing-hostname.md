@@ -1,0 +1,1 @@
+Edit /etc/hostname and /etc/hosts (with sudo) and change all versions of old hostname to new hostname.  Will require reboot.
