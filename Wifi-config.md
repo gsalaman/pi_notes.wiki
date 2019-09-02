@@ -11,20 +11,9 @@ Then, edit that file and remove the cleartext psk.  Then do:
 
 ## Multiple network config
 GLENN NOTES...NOT VALID YET!!!
-Example, using home and school:
-In /etc/wpa_supplicant/wpa_supplicant.conf:
-
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev  
-update_config=1  
-  
-network={  
-     ssid="SCHOOLS NETWORK NAME"  
-     psk="SCHOOLS PASSWORD"  
-     id_str="school"  
-}  
-  
-network={  
-     ssid="HOME NETWORK NAME"  
-     psk="HOME PASSWORD"  
-     id_str="home"  
+In wpa_supplicant.conf, add an ID string to each network...like this:
+network = {  
+<sp><sp>ssid="your_network"  
+<sp><sp>psk=encoded_data  
+<sp><sp>id_str="home"  
 }  
